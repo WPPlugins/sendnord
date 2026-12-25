@@ -1,0 +1,633 @@
+# Copyright (C) 2026 Sendnord
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-22T06:45:04+01:00\n"
+"Project-Id-Version: Sendnord – Email Marketing, Signup Forms and Automations 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sendnord\n"
+"X-Domain: sendnord\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: sendnord.php:3
+msgid "Sendnord – Email Marketing, Signup Forms and Automations"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: sendnord.php:4
+msgid "https://sendnord.com/integrations/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: sendnord.php:5
+msgid "Sendnord signup forms, opt-in checkboxes, form plugin connections and WooCommerce sync: orders, abandoned checkouts, products and unique coupon codes."
+msgstr ""
+
+#. Author of the plugin
+#: sendnord.php:9
+msgid "Sendnord"
+msgstr ""
+
+#. Author URI of the plugin
+#: sendnord.php:10
+msgid "https://sendnord.com"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:34
+msgid "Settings"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:51
+msgid "We use Sendnord to send email. When you sign up through a form or tick an email checkbox, your email address, the details you entered, your IP address, browser and the page you were on are sent to Sendnord as a record of your consent."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:52
+msgid "If you shop with us, your email address, name, phone, company, city, country and order details (products, prices, discounts) are sent to Sendnord so we can send order-related email and see what our email campaigns lead to. If you enter your email at checkout, the contents of your cart are sent too, so we can remind you of it. Buying does not subscribe you to marketing email."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:53
+msgid "Sendnord privacy policy: https://sendnord.com/privacy"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:99
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:260
+msgid "Connected to Sendnord."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:261
+msgid "Disconnected. Sendnord no longer receives data from this site."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:262
+msgid "The connection works."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:263
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:264
+msgid "Importing past orders in the background. This page shows the progress."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:265
+msgid "Sending your products to Sendnord in the background. This page shows the progress."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:266
+msgid "Adding existing users in the background. This page shows the progress."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:267
+msgid "Form connection saved."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:268
+msgid "To use the whole form as consent, confirm that the form asks people to sign up for email."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:269
+msgid "Choose the checkbox people tick to agree to email."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:270
+msgid "Choose the field that holds the email address."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:271
+msgid "Signing in needs a site on https. Connect with an API key instead."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:272
+msgid "Sendnord access was not granted."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:273
+msgid "Connecting failed. See Recent problems below."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:274
+msgid "That did not work. See Recent problems below."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:288
+#: includes/class-sendnord-admin.php:308
+msgid "Connection"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:289
+#: includes/class-sendnord-admin.php:342
+msgid "Signup forms"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:290
+msgid "Form plugins"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:295
+#: includes/class-sendnord-admin.php:544
+msgid "Users"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:309
+msgid "Connect this site to your Sendnord account."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:312
+msgid "In Sendnord, open Settings › API keys and create a key with these permissions: Contacts read and write, Forms read, Events write, and Store write for WooCommerce products and coupons."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:314
+msgid "You will sign in to Sendnord and approve access."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:315
+msgid "Connect to Sendnord"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:316
+msgid "Use an API key instead"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:317
+#: includes/class-sendnord-admin.php:322
+msgid "Connect with API key"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:321
+msgid "This site does not use https, so it connects with an API key."
+msgstr ""
+
+#. translators: 1: Sendnord account name, 2: how it is connected
+#: includes/class-sendnord-admin.php:330
+#, php-format
+msgid "Connected to %1$s (%2$s)."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:331
+msgid "your Sendnord account"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:332
+msgid "signed in"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:332
+msgid "API key"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:334
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:335
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:342
+msgid "Add the \"Sendnord form\" block to any page, or the shortcode below. Forms are designed in Sendnord."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:344
+#: includes/class-sendnord-admin.php:387
+#: blocks/form/index.js:28
+msgid "Form"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:344
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:350
+msgid "No active forms yet. Create one in Sendnord under Forms."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:352
+msgid "Email opt-in checkboxes"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:353
+msgid "An unticked checkbox. Only people who tick it are subscribed, through the form you choose (its list, double opt-in and consent record apply)."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:358
+msgid "Subscribe through"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:358
+msgid "Off"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:359
+msgid "Checkbox text"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:360
+msgid "On the registration form"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:361
+msgid "On the comment form"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:363
+msgid "At WooCommerce checkout"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:365
+#: includes/class-sendnord-admin.php:498
+#: includes/class-sendnord-admin.php:552
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:374
+msgid "Send signups from Contact Form 7, WPForms, Elementor Pro, Gravity Forms or Ninja Forms to Sendnord. None of them is active on this site."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:382
+msgid "Choose which forms sign people up in Sendnord. Only people who agree to email are sent: they tick a checkbox in the form, or the whole form is a signup form."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:387
+msgid "Plugin"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:387
+msgid "Signs up through"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:389
+msgid "No forms yet."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:396
+msgid "Not sending: the consent checkbox was removed from this form or now has several choices. Choose one again."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:399
+msgid "Edit"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:399
+msgid "Set up"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:403
+msgid "Elementor forms appear here after their first submission: send a test entry to set one up."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:429
+msgid "All forms"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:434
+msgid "Sign up through"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:434
+msgid "Off: don't send this form"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:435
+msgid "The Sendnord form whose list, double opt-in and consent text apply."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:436
+msgid "Email"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:436
+msgid "Choose a field"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:438
+msgid "Consent"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:439
+msgid "Only when this checkbox is ticked:"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:440
+msgid "Choose a checkbox"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:443
+msgid "Choose the checkbox whose text says people will get email from you. It must start unticked. A box about terms or privacy is not consent to email. Checkbox lists with several choices are not shown."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:444
+msgid "This form has no checkbox for consent. Add one with a single choice, such as \"Email me news and offers\"."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:446
+msgid "Everyone who sends the form"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:448
+msgid "I confirm this form is a signup form: it tells people they will get email from us, and sending it is how they ask for it."
+msgstr ""
+
+#. translators: 1: user name, 2: date
+#: includes/class-sendnord-admin.php:454
+#, php-format
+msgid "Confirmed by %1$s on %2$s."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:462
+msgid "Name"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:463
+msgid "First name"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:464
+msgid "Last name"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:465
+msgid "Phone"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:466
+msgid "Company"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:467
+msgid "Job title"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:468
+msgid "City"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:469
+msgid "Country"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:472
+msgid "Not sent"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:475
+msgid "Save"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:484
+msgid "Product sync and coupon codes need a new permission. Disconnect and connect again to approve it."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:486
+msgid "Product sync and coupon codes need an API key with the Store write permission. Disconnect and connect with such a key."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:491
+msgid "What this store sends"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:492
+msgid "Orders"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:492
+msgid "Placed, fulfilled, cancelled and refunded orders, for post-purchase automations, segments and revenue reports. Buyers are added without marketing consent unless they tick the opt-in."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:493
+msgid "Each product ordered"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:493
+msgid "One Ordered Product event per line, for product and category segments."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:494
+msgid "Abandoned checkouts"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:494
+msgid "Started Checkout when a shopper enters their email at checkout, with a link that restores their cart."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:495
+msgid "Product views and add to cart"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:495
+msgid "Only for shoppers who are logged in or already entered their email. Off by default."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:496
+#: includes/class-sendnord-admin.php:502
+msgid "Product catalogue"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:496
+msgid "Published products with prices, images and stock, for product blocks in emails: best sellers, newest, products you pick and products related to an order."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:497
+#: includes/class-sendnord-admin.php:522
+msgid "Unique coupon codes"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:497
+msgid "Lets Sendnord coupons of the kind WooCommerce make one-time codes in this store, copied from a coupon you choose."
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/class-sendnord-admin.php:507
+#, php-format
+msgid "Sending products: %d so far."
+msgstr ""
+
+#. translators: 1: number of products, 2: date
+#: includes/class-sendnord-admin.php:512
+#, php-format
+msgid "%1$d products in Sendnord. Last full sync %2$s; changes are sent as you make them."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:518
+msgid "Sync all products now"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:523
+msgid "In Sendnord, open Coupons, create a coupon of the kind WooCommerce and enter the code of a coupon in this store. Its discount and rules are copied into codes that work once, for one customer."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:526
+msgid "Past orders"
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/class-sendnord-admin.php:532
+#, php-format
+msgid "Importing: %d orders so far."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:532
+#, php-format
+msgid "Imported %d orders."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:537
+msgid "Import paid orders so segments and reports include your history. Past orders never start automations."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:538
+msgid "Import past orders"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:538
+msgid "From the last"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:538
+msgid "months"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:545
+msgid "Add users to Sendnord"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:545
+msgid "Users with the roles below become Sendnord contacts with a Created Account event, for segments and welcome automations. This does not subscribe them: they only get marketing email after signing up through a form or opt-in checkbox."
+msgstr ""
+
+#. translators: %d: number of users
+#: includes/class-sendnord-admin.php:560
+#, php-format
+msgid "Adding users: %d so far."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:560
+#, php-format
+msgid "Added %d users."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:565
+msgid "Existing users are added as history: their account events never start automations."
+msgstr ""
+
+#: includes/class-sendnord-admin.php:566
+msgid "Add existing users"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:576
+msgid "Recent problems"
+msgstr ""
+
+#: includes/class-sendnord-admin.php:581
+msgid "Clear"
+msgstr ""
+
+#: includes/class-sendnord-bridges.php:196
+msgid "Could not list the forms of a form plugin."
+msgstr ""
+
+#. translators: %s: coupon code
+#: includes/class-sendnord-coupons.php:103
+#, php-format
+msgid "The template coupon \"%s\" was not found in WooCommerce. Sendnord emails with this coupon wait until it exists."
+msgstr ""
+
+#. translators: %s: Sendnord coupon name
+#: includes/class-sendnord-coupons.php:155
+#, php-format
+msgid "Made by Sendnord for \"%s\". One use."
+msgstr ""
+
+#: includes/class-sendnord-forms.php:109
+msgid "This Sendnord form is not available. Check that it is active in Sendnord."
+msgstr ""
+
+#: includes/class-sendnord-forms.php:130
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr ""
+
+#: includes/class-sendnord-forms.php:131
+msgid "Thanks for subscribing!"
+msgstr ""
+
+#: includes/class-sendnord-forms.php:136
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-sendnord-forms.php:139
+msgid "Please tick the box to agree before subscribing."
+msgstr ""
+
+#: includes/class-sendnord-forms.php:161
+msgid "I agree to receive emails."
+msgstr ""
+
+#: includes/class-sendnord-forms.php:166
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-sendnord-forms.php:172
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-sendnord-optins.php:48
+msgid "Email me news and offers. I can unsubscribe at any time."
+msgstr ""
+
+#. translators: 1: number of products, 2: product name, 3: reason
+#: includes/class-sendnord-store.php:333
+#, php-format
+msgid "%1$d products were not added to Sendnord, for example \"%2$s\": %3$s"
+msgstr ""
+
+#: blocks/form/index.js:16
+msgid "Choose a form"
+msgstr ""
+
+#: blocks/form/index.js:20
+#: blocks/form/index.js:32
+msgid "Sendnord form"
+msgstr ""
+
+#: blocks/form/index.js:33
+msgid "No active forms. Create one in Sendnord under Forms, or connect Sendnord on the Sendnord admin page."
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block title"
+msgid "Sendnord form"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block description"
+msgid "A Sendnord signup form. People who sign up go straight to the list the form adds to, with double opt-in if the form uses it."
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "newsletter"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "signup"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "subscribe"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""

@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "sendnord/form",
+	"title": "Sendnord form",
+	"category": "widgets",
+	"icon": "email",
+	"description": "A Sendnord signup form. People who sign up go straight to the list the form adds to, with double opt-in if the form uses it.",
+	"keywords": [ "newsletter", "signup", "subscribe", "email" ],
+	"textdomain": "sendnord",
+	"attributes": { "formId": { "type": "string", "default": "" } },
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js"
+}

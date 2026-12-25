@@ -1,0 +1,7 @@
+.sendnord-form{max-width:32rem}
+.sendnord-form__field label{display:block;font-weight:600;margin-bottom:.25rem}
+.sendnord-form__field input{width:100%;box-sizing:border-box}
+.sendnord-form__consent label{display:flex;gap:.5rem;align-items:flex-start}
+.sendnord-form__hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.sendnord-form__notice{padding:.75rem 1rem;border-left:3px solid currentColor}
+.sendnord-form__error{color:#b32d2e}
